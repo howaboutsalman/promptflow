@@ -21,7 +21,7 @@ pytest-xdist
 setuptools
 setuptools_rust
 twine==4.0.0
-vcrpy==5.1.0  # record and replay http requests for pfazure tests
+vcrpy==8.2.1  # record and replay http requests for pfazure tests
 wheel
 httpx
 
